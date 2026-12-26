@@ -54,7 +54,7 @@
 
 问题驱动的发展：每一个新范式的出现，都是为了解决上一代的痛点，但同时又引入了新的问题
 
-<img src="https://raw.githubusercontent.com/datawhalechina/Hello-Agents/main/docs/images/2-figures/1757246501849-00.png" alt="img" style="zoom:50%;" />
+<img src="images/1.png" alt="history" style="zoom:50%;" />
 
 ## 基于符号和逻辑的早期智能体
 
@@ -93,7 +93,7 @@
 + 理解的多重性：If you 'understand' something in only one way then you scarcely understand it at all. 理解是什么？我能背出来一个东西就算理解吗，一个事物一个知识可以有不止一个种思考方式。如果用一种思考方式行不通，那就换另一种。比如理解递归，能描述定义，能够模拟调用栈，能够画出递归树，能够解释递归的正确性，能够编写递归算法，能够将递归优化为迭代。这些方式都可以解释递归。
 + 理解的组合性：理解不是由一个单一的能力组成的，而是由不同的基础认知能力组合而成的。
 
-<img src="C:\Users\hxc\AppData\Roaming\Typora\typora-user-images\image-20261215160016071.png" alt="image-20261215160016071" style="zoom: 50%;" />
+<img src="images/2.png" alt="history" style="zoom:50%;" />
 
 常识：明斯基认为常识由大量不同形式的知识构成。真正困难的事是如何在恰当的情况下激活恰当的知识，隐藏恰当的知识。
 
@@ -109,7 +109,7 @@
 
 思考：既然智能不能被设计出来，那能不能被学习出来呢？
 
-<img src="C:\Users\hxc\AppData\Roaming\Typora\typora-user-images\image-20261217114635056.png" alt="image-20261217114635056" style="zoom:50%;" />
+<img src="images/3.png" alt="history" style="zoom:50%;" />
 
 联结主义：一种自下而上的方法，使其能够从原始数据中理解世界
 
@@ -239,7 +239,7 @@ $$
 
 编码器-解码器 (Encoder-Decoder)架构：编码器来理解句子，解码器来生成句子
 
-<img src="C:\Users\hxc\AppData\Roaming\Typora\typora-user-images\image-20261225160919913.png" alt="image-20261225160919913" style="zoom:33%;" />
+<img src="images/4.png" alt="history" style="zoom:50%;" />
 
 字注意力机制：它允许模型在处理序列中的每一个词时，都能兼顾句子中的所有其他词，并为这些词分配不同的“注意力权重”。权重越高的词，代表其与当前词的关联性越强，其信息也应该在当前词的表示中占据更大的比重。
 
@@ -293,7 +293,7 @@ Decoder-Only架构：不要编码器，既然目标是推测下一个词，那�
 
 为什么需要采样？因为最后Transformer输出的一串概率token分布，你需要选择哪一个token作为最终的输出呢？这种策略的选择涉及解码策略和样本参数
 
-<img src="C:\Users\hxc\AppData\Roaming\Typora\typora-user-images\image-20261226194420214.png" alt="image-20261226194420214" style="zoom:33%;" />
+<img src="images/5.png" alt="history" style="zoom: 50%;" />
 
 采样的方式
 
