@@ -233,6 +233,7 @@ flowchart LR
 + 引入细胞记忆提供一条长期传递信息的通路
 + 门控机制：通过sigmoid函数控制信息流动。三个门遗忘门输入门输出门。
 
+
 $$
 C_t=f_t\odot C_{t-1}+i_t\odot\widetilde C_t \newline
 
