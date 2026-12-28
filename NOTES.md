@@ -355,3 +355,34 @@ CoT
 + 开源模型：Llama，Qwen，Mistral
 
 缩放法则：在对数-对数坐标系下，模型的性能（通常用损失 Loss 来衡量）与参数量、数据量和计算量这三个因素都呈现出平滑的幂律关系。简单来说，只要我们持续、按比例地增加这三个要素，模型的性能就会可预测地、平滑地提升，而不会出现明显的瓶颈。
+
+# 智能体经典范式
+
+## ReAct架构
+
+普林斯顿大学的 Shunyu Yao（姚顺雨）等人在 2022 年提出，并发表于 ICLR 2023。
+
+由 thought，action，observation 三个部分组成可以循环的组件
+
+<img src="images/6.png" alt="history" style="zoom: 50%;" />
+
+核心思想：把语言模型的生成能力放进一个能够持续与环境交互的反馈循环中
+
+## Plan and Solve架构
+
+Lei Wang 等人在 2023 年提出，发表于自然语言处理顶会 ACL 2023。
+
+<img src="images/7.png" alt="history" style="zoom: 50%;" />
+
+核心思想：在开始具体求解之前，先确定整个问题需要经过哪些步骤才能解决
+
+## Reflection 架构
+
+Reflection 在学术研究中有两个非常具有代表性的工作。
+
+- **Self-Refine（2023）**：通过自我反馈不断优化当前生成的结果。
+- **Reflexion（2023）**：通过语言形式的反馈和记忆，让智能体从过去的尝试中学习。
+
+<img src="images/8.png" alt="history" style="zoom: 50%;" />
+
+核心思想：建立内部的自我反馈，不断优化达到目标

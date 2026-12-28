@@ -57,7 +57,7 @@ def get_attraction(city: str, weather: str) -> str:
     """
     根据城市和天气，使用Tavily Search API 搜索并返回优化后的景点推荐
     """
-    # environ是os模块里的一个类字典对线，储存当前进程的操作系统环境变量集合
+    # environ是os模块里的一个类字典对象，储存当前进程的操作系统环境变量集合
     api_key = os.environ.get("TAVILY_API_KEY")
     if not api_key:
         return "错误：未配置TAVILY_API_KEY"

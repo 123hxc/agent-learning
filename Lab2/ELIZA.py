@@ -58,6 +58,7 @@ def respond(user_input):
         # IGNORECASE 忽略大小写
         match = re.search(pattern,user_input,re.IGNORECASE)
         if match:
+            # groups()返回捕获组的元组
             captured_group = match.group(1) if match.groups() else ''
             swapped_group = swap_pronouns(captured_group)
             # choice 从一个序列中随机选一个元素返回；format()把{}占位符替换成传入的参数
